@@ -1,3 +1,7 @@
+# Custom Ignore
+/logs
+
+# Standard Python GitIgnore from GH
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
